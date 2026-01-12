@@ -1,0 +1,232 @@
+{
+  "heading": "G6_Order Of Operations",
+  "topics": [
+    {
+        "heading": "Order Of Operations",
+        "questions": [
+  {
+    "questionNo": 1,
+    "question": ["Find the value of:<br> 3² + 2³"],
+    "options": [
+      { "text": "11" },
+      { "text": "13" },
+      { "text": "17" },
+      { "text": "18" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 2,
+    "question": ["What should be done first in this expression?<br> 10 + 16 ÷ 4 – 3"],
+    "options": [
+      { "text": "Add 10 + 16" },
+      { "text": "Divide 16 ÷ 4" },
+      { "text": "Subtract 3 from 10" },
+      { "text": "Do all at once" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 3,
+    "question": ["In the expression 18 – (4 + 2) × 3, which operation comes first?"],
+    "options": [
+      { "text": "Multiply 2 × 3" },
+      { "text": "Subtract 4 from 18" },
+      { "text": "Solve 4 + 2" },
+      { "text": "Multiply 18 × 3" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 4,
+    "question": ["Which operation is performed first in:<br> 36 ÷ 6 × 2 + 5"],
+    "options": [
+      { "text": "6 × 2" },
+      { "text": "2 + 5" },
+      { "text": "36 ÷ 6" },
+      { "text": "36 ÷ 2" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 5,
+    "question": ["What comes first when solving:<br> (30 – 12) ÷ 3 + 1"],
+    "options": [
+      { "text": "Divide 30 by 3" },
+      { "text": "Subtract 12 from 30" },
+      { "text": "Add 1 to 3" },
+      { "text": "Multiply 3 × 1" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 6,
+    "question": ["Find the next step: 28 – 6 ÷ 3 × 2<br>Step 1: 6 ÷ 3 = 2<br>Step 2: ______"],
+    "options": [
+      { "text": "28 – 6 × 2" },
+      { "text": "28 – 2 × 2" },
+      { "text": "28 – 1" },
+      { "text": "28 – 3" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 7,
+    "question": ["Tina simplified: 36 – 12 ÷ 4 × 2 = 36 – 12 ÷ 8<br> What was her mistake?"],
+    "options": [
+      { "text": "She multiplied 4 × 2 before dividing" },
+      { "text": "She added before dividing" },
+      { "text": "She skipped subtraction" },
+      { "text": "She divided incorrectly" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 8,
+    "question": ["Soham solved: (16 – 4) + 6 × 2 = 24.<br> Is this correct?"],
+    "options": [
+      { "text": "Yes" },
+      { "text": "No, added before multiplying" },
+      { "text": "No, solved bracket wrong" },
+      { "text": "No, forgot to subtract" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 9,
+    "question": ["What is the value of this expression?<br> (18 – 6) × 3 + 2"],
+    "options": [
+      { "text": "14" },
+      { "text": "36" },
+      { "text": "38" },
+      { "text": "12" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 10,
+    "question": ["Calculate the value of: 30 ÷ 5 + 4 × 2"],
+    "options": [
+      { "text": "4" },
+      { "text": "14" },
+      { "text": "12" },
+      { "text": "8" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 11,
+    "question": ["Evaluate the expression: [60 – (4 + 6)] ÷ 2"],
+    "options": [
+      { "text": "25" },
+      { "text": "30" },
+      { "text": "28" },
+      { "text": "20" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 12,
+    "question": ["What is the value of this expression?<br> (15 + 5) ÷ 4 + 6"],
+    "options": [
+      { "text": "11" },
+      { "text": "10" },
+      { "text": "8" },
+      { "text": "9" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 13,
+    "question": ["Follow the correct order of operations to find the result of:<br> 6 + [18 – (8 ÷ 4)] × 2 + 4"],
+    "options": [
+      { "text": "26" },
+      { "text": "30" },
+      { "text": "34" },
+      { "text": "42" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 14,
+    "question": ["Choose the correct result:<br> [48 − (6 + 6)] ÷ 6"],
+    "options": [
+      { "text": "4" },
+      { "text": "5" },
+      { "text": "6" },
+      { "text": "8" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 15,
+    "question": ["What is the value of the expression?<br> (20 − 5) × 2 ÷ 5 + 4"],
+    "options": [
+      { "text": "8" },
+      { "text": "10" },
+      { "text": "6" },
+      { "text": "9" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 16,
+    "question": ["Find the value using the correct order of operations:<br> 9 + (12 ÷ 3) × 4 − 5"],
+    "options": [
+      { "text": "16" },
+      { "text": "18" },
+      { "text": "20" },
+      { "text": "24" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 17,
+    "question": ["Evaluate:<br> {[36 ÷ (6 − 3)] + (4 × 2)} − {[5 + (7 − 3)]}"],
+    "options": [
+      { "text": "11" },
+      { "text": "15" },
+      { "text": "17" },
+      { "text": "19" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 18,
+    "question": ["Evaluate:<br> {18 − [6 ÷ (3 + 3)]} × {[6 + (3 × 2)] ÷ 3}"],
+    "options": [
+      { "text": "32" },
+      { "text": "44" },
+      { "text": "56" },
+      { "text": "68" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 19,
+    "question": ["Evaluate:<br> {[24 ÷ (8 − 4)] + 3} × {[5 + (6 − 1)] ÷ 5}"],
+    "options": [
+      { "text": "12" },
+      { "text": "18" },
+      { "text": "24" },
+      { "text": "30" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 20,
+    "question": ["Work out the value:<br> {[36 ÷ (10 − 4)] + (3 × 4)} ÷ {[6 + (8 − 2)] ÷ 2}"],
+    "options": [
+      { "text": "3" },
+      { "text": "5" },
+      { "text": "6" },
+      { "text": "7" }
+    ],
+    "answer": 0
+  }
+]
+
+
+      }
+  ]
+}
